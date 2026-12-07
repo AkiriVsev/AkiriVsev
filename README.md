@@ -77,6 +77,18 @@ const seva = {
       <img src="./images/nodedotjs.svg" width="45" height="45">
       <br>NodeJS
     </td>
+     <td align="center" width="90">
+          <img src="./images/mysql.svg" width="45" height="45">
+          <br>MySQL
+     </td>
+     <td align="center" width="90">
+          <img src="./images/php.svg" width="45" height="45">
+          <br>PHP
+     </td>
+     <td align="center" width="90">
+          <img src="./images/typescript.svg" width="45" height="45">
+          <br>TypeScript
+     </td>
   </tr>
 </table>
 
@@ -88,18 +100,15 @@ const seva = {
 
 <table align="center">
   <tr>
-    <td align="center" width="90"><img src="./images/mysql.svg" width="45" height="45"><br>MySQL</td>
     <td align="center" width="90"><img src="./images/react.svg" width="45" height="45"><br>React</td>
     <td align="center" width="90"><img src="./images/angular.svg" width="45" height="45"><br>Angular</td>
     <td align="center" width="90"><img src="./images/sass.svg" width="45" height="45"><br>Sass</td>
-    <td align="center" width="90"><img src="./images/typescript.svg" width="45" height="45"><br>TypeScript</td>
-    <td align="center" width="90"><img src="./images/php.svg" width="45" height="45"><br>PHP</td>
     <td align="center" width="90"><img src="./images/redux.svg" width="45" height="45"><br>Redux</td>
     <td align="center" width="90"><img src="./images/cplusplus.svg" width="45" height="45"><br>C++</td>
+     <td align="center" width="90"><img src="./images/bem.svg" width="45" height="45"><br>BEM</td>
+    <td align="center" width="90"><img src="./images/c.svg" width="45" height="45"><br>C</td>
   </tr>
   <tr>
-    <td align="center" width="90"><img src="./images/bem.svg" width="45" height="45"><br>BEM</td>
-    <td align="center" width="90"><img src="./images/c.svg" width="45" height="45"><br>C</td>
     <td align="center" width="90"><img src="./images/icons8-c-sharp-logo.svg" width="45" height="45"><br>C#</td>
     <td align="center" width="90"><img src="./images/jquery.svg" width="45" height="45"><br>jQuery</td>
     <td align="center" width="90"><img src="./images/python.svg" width="45" height="45"><br>Python</td>
